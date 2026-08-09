@@ -6,22 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Made for Shahoda ❤️</title>
-  .couple-photo {
-    width: 100%;
-    max-width: 350px;
-    border-radius: 20px;
-    margin: 20px auto;
-    display: block;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-  
-}.couple-photo {
-    width: 100%;
-    max-width: 350px;
-    border-radius: 20px;
-    margin: 20px auto;
-    display: block;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
-}
 
   <style>
     * {
@@ -34,23 +18,31 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      background: linear-gradient(135deg, #ffd6e7, #fff);
+      background: linear-gradient(135deg, #ffd6e7, #fff0f5);
       font-family: Arial, sans-serif;
     }
 
-    <img src="IMG_20260807_193644.jpg" class="couple-photo">
-    <
+    .card {
       width: 90%;
       max-width: 500px;
       background: white;
       padding: 35px 25px;
       border-radius: 25px;
       text-align: center;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
     }
 
     .heart {
       font-size: 50px;
+    }
+
+    .couple-photo {
+      width: 100%;
+      max-width: 350px;
+      border-radius: 20px;
+      margin: 20px auto;
+      display: block;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
     }
 
     h1 {
@@ -66,8 +58,18 @@
 
     audio {
       width: 100%;
+      margin-top: 15px;
+    }
+
+    #qrcode {
+      margin: 20px auto;
+      display: flex;
+      justify-content: center;
     }
   </style>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
 </head>
 
 <body>
@@ -76,16 +78,37 @@
 
     <div class="heart">❤️</div>
 
+    <img
+      src="IMG_20260807_193644.jpg"
+      class="couple-photo"
+      alt="Our Photo"
+    >
+
     <h1>Made for Shahoda ❤️</h1>
 
-    <p>اضغطي هنا واسمعي الأغنية اللي اخترتها ليكي 🎵</p>
+    <p>
+      You are the most beautiful part of my life ❤️
+    </p>
 
     <audio controls>
       <source src="10_Aghla_Min_Omry.mp3" type="audio/mpeg">
       المتصفح لا يدعم تشغيل الصوت.
     </audio>
 
+    <h2>Scan Me ❤️</h2>
+
+    <div id="qrcode"></div>
+
   </div>
 
+  <script>
+    new QRCode(document.getElementById("qrcode"), {
+      text: "https://example.com",
+      width: 200,
+      height: 200
+    });
+  </script>
+
 </body>
+
 </html>
